@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(120deg, #1d2671, #c33764);
+    min-height: 100vh;
+}
+
+.card {
+    border-radius: 20px;
+    background: #ffffff;
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, #1d2671, #c33764);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+.btn {
+    border-radius: 30px;
+    font-size: 16px;
+}
